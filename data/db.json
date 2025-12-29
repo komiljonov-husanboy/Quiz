@@ -1,0 +1,230 @@
+{
+  "categories": [
+    {
+      "id": "cat-js",
+      "name": "JavaScript",
+      "description": "JavaScript asoslari va advanced savollar"
+    },
+    {
+      "id": "cat-html",
+      "name": "HTML & CSS",
+      "description": "Frontend asoslari"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "quiz-js-1",
+      "title": "Full Web Development Quiz",
+      "description": "JS va Frontend bo'yicha umumiy test",
+      "categoryId": "cat-js",
+      "timeLimit": 1200,
+      "questionCount": 20,
+      "createdAt": "2025-01-01",
+      "isActive": true
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-js-1",
+      "quizId": "quiz-js-1",
+      "categoryId": "cat-js",
+      "question": "JavaScript nima?",
+      "options": ["Dasturlash tili", "Brauzer", "Framework", "Ma'lumotlar bazasi"],
+      "correctAnswer": 0,
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": "q-js-2",
+      "quizId": "quiz-js-1",
+      "categoryId": "cat-js",
+      "question": "JavaScript qayerda ishlaydi?",
+      "options": ["Faqat serverda", "Faqat brauzerda", "Brauzer va serverda", "Faqat mobil qurilmalarda"],
+      "correctAnswer": 2,
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": "q-js-3",
+      "quizId": "quiz-js-1",
+      "categoryId": "cat-js",
+      "question": "Quyidagilardan qaysi biri JavaScript data type emas?",
+      "options": ["String", "Boolean", "Number", "Character"],
+      "correctAnswer": 3,
+      "difficulty": "medium",
+      "points": 2
+    },
+    {
+      "id": "q-js-4",
+      "quizId": "quiz-js-1",
+      "categoryId": "cat-js",
+      "question": "`const` bilan e’lon qilingan o‘zgaruvchini qayta o‘zgartirish mumkinmi?",
+      "options": ["Ha, har doim", "Yo‘q, umuman mumkin emas", "Faqat object ichidagi qiymatlarini", "Faqat number bo‘lsa"],
+      "correctAnswer": 2,
+      "difficulty": "medium",
+      "points": 2
+    },
+    {
+      "id": "q-js-5",
+      "quizId": "quiz-js-1",
+      "categoryId": "cat-js",
+      "question": "`===` operatori nimani tekshiradi?",
+      "options": ["Faqat qiymatni", "Faqat tipni", "Qiymat va tipni", "Faqat stringlarni"],
+      "correctAnswer": 2,
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": "q-js-6",
+      "quizId": "quiz-js-1",
+      "categoryId": "cat-js",
+      "question": "Closure nima?",
+      "options": ["Ichki funksiyaning tashqi scope-ga kirish huquqi", "Funksiyani o'chirib yuborish", "Global o'zgaruvchi", "Massivni tartiblash"],
+      "correctAnswer": 0,
+      "difficulty": "hard",
+      "points": 3
+    },
+    {
+      "id": "q-js-7",
+      "quizId": "quiz-js-1",
+      "categoryId": "cat-js",
+      "question": "JavaScriptda 'Hoisting' nima?",
+      "options": ["Xatolarni ushlash", "O'zgaruvchi va funksiyalarni tepaga ko'tarish", "Ma'lumotlarni saqlash", "Loopni to'xtatish"],
+      "correctAnswer": 1,
+      "difficulty": "medium",
+      "points": 2
+    },
+    {
+      "id": "q-js-8",
+      "quizId": "quiz-js-1",
+      "categoryId": "cat-js",
+      "question": "'null' tipi nimaga teng (typeof null)?",
+      "options": ["null", "undefined", "object", "number"],
+      "correctAnswer": 2,
+      "difficulty": "medium",
+      "points": 2
+    },
+    {
+      "id": "q-html-1",
+      "quizId": "quiz-js-1",
+      "categoryId": "cat-html",
+      "question": "HTML nima?",
+      "options": ["Dasturlash tili", "Belgilash tili (Markup language)", "Ma'lumotlar bazasi", "Dizayn vositasi"],
+      "correctAnswer": 1,
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": "q-html-2",
+      "quizId": "quiz-js-1",
+      "categoryId": "cat-html",
+      "question": "Eng katta sarlavha tegi qaysi?",
+      "options": ["<head>", "<h6>", "<header>", "<h1>"],
+      "correctAnswer": 3,
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": "q-html-3",
+      "quizId": "quiz-js-1",
+      "categoryId": "cat-html",
+      "question": "Giperhavola yaratish uchun qaysi teg ishlatiladi?",
+      "options": ["<link>", "<a>", "<href>", "<url>"],
+      "correctAnswer": 1,
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": "q-css-1",
+      "quizId": "quiz-js-1",
+      "categoryId": "cat-html",
+      "question": "CSSda 'id' selektori qaysi belgi bilan yoziladi?",
+      "options": [".", "#", "*", "@"],
+      "correctAnswer": 1,
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": "q-css-2",
+      "quizId": "quiz-js-1",
+      "categoryId": "cat-html",
+      "question": "Elementning ichki masofasini qaysi xususiyat belgilaydi?",
+      "options": ["margin", "border", "padding", "spacing"],
+      "correctAnswer": 2,
+      "difficulty": "medium",
+      "points": 2
+    },
+    {
+      "id": "q-js-9",
+      "quizId": "quiz-js-1",
+      "categoryId": "cat-js",
+      "question": "NaN ning turi nima?",
+      "options": ["Not-a-Number", "number", "undefined", "object"],
+      "correctAnswer": 1,
+      "difficulty": "medium",
+      "points": 2
+    },
+    {
+      "id": "q-js-10",
+      "quizId": "quiz-js-1",
+      "categoryId": "cat-js",
+      "question": "Qaysi metod massivning oxiriga element qo'shadi?",
+      "options": ["pop()", "shift()", "unshift()", "push()"],
+      "correctAnswer": 3,
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": "q-js-11",
+      "quizId": "quiz-js-1",
+      "categoryId": "cat-js",
+      "question": "Event Delegation nima?",
+      "options": ["Har bir elementga event bog'lash", "Ota element orqali farzandlardagi eventni tutish", "Eventni o'chirib qo'yish", "Faqat bir marta ishlaydigan event"],
+      "correctAnswer": 1,
+      "difficulty": "hard",
+      "points": 3
+    },
+    {
+      "id": "q-js-12",
+      "quizId": "quiz-js-1",
+      "categoryId": "cat-js",
+      "question": "Promise-ning nechta holati (state) bor?",
+      "options": ["2 ta", "3 ta", "4 ta", "Cheksiz"],
+      "correctAnswer": 1,
+      "difficulty": "medium",
+      "points": 2
+    },
+    {
+      "id": "q-css-3",
+      "quizId": "quiz-js-1",
+      "categoryId": "cat-html",
+      "question": "Flexbox-da elementlarni markazga keltirish uchun nima ishlatiladi?",
+      "options": ["align-items: center", "justify-content: center", "Har ikkalasi", "float: center"],
+      "correctAnswer": 2,
+      "difficulty": "medium",
+      "points": 2
+    },
+    {
+      "id": "q-js-13",
+      "quizId": "quiz-js-1",
+      "categoryId": "cat-js",
+      "question": "JavaScriptda 'strict mode' ni qanday yoqish mumkin?",
+      "options": ["--strict", "use strict", "'use strict'", "strict: true"],
+      "correctAnswer": 2,
+      "difficulty": "medium",
+      "points": 2
+    },
+    {
+      "id": "q-js-14",
+      "quizId": "quiz-js-1",
+      "categoryId": "cat-js",
+      "question": "JSON.stringify() vazifasi nima?",
+      "options": ["JSONni obyektga o'girish", "Obyektni string (JSON) ko'rinishiga o'girish", "Ma'lumotni o'chirish", "Brauzerda saqlash"],
+      "correctAnswer": 1,
+      "difficulty": "medium",
+      "points": 2
+    }
+  ],
+  "results": [],
+  "users": []
+}

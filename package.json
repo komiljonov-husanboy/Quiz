@@ -1,0 +1,8 @@
+{
+  "scripts": {
+    "server": "json-server --watch ./data/db.json --port 0304"
+  },
+  "dependencies": {
+    "json-server": "^1.0.0-beta.3"
+  }
+}
